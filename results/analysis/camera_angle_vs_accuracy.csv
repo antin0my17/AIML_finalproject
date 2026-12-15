@@ -1,0 +1,29 @@
+clip_id,pitcher,label,view,slowmo,correct,camera_angle,side_view
+hill_01,hill,low,side-diagonal (fan video),False,1.0,1.019,True
+lawrence_01,lawrence,low,side (3B),False,1.0,3.048,True
+ginkel_01,ginkel,three_quarter,side (3B),False,1.0,4.886,True
+peralta_01,peralta,three_quarter,side (3B),False,1.0,5.681,True
+burnes_01,burnes,three_quarter,side,False,1.0,6.442,True
+snell_01,snell,overhand,side (1B),False,0.0,7.346,True
+suarez_01,suarez,three_quarter,side (1B),False,0.0,7.497,True
+sale_01,sale,low,side (1B),False,0.4,8.155,True
+bummer_01,bummer,low,side (1B),False,0.4,10.8,True
+brown_01,brown,overhand,side,False,0.6,12.015,True
+yesavage_01,yesavage,overhand,side,False,0.0,12.356,True
+rogers_01,rogers,low,side,False,1.0,12.688,True
+topa_01,topa,low,side (3B),False,0.0,16.402,True
+crochet_01,crochet,three_quarter,front-diagonal (3B side),False,0.0,16.975,True
+crochet_02,crochet,three_quarter,back-diagonal (1B side),False,0.0,17.181,True
+kershaw_01,kershaw,overhand,side (1B),False,0.0,17.651,True
+pressly_01,pressly,overhand,side (3B),False,0.4,17.679,True
+gausman_01,gausman,three_quarter,side,False,1.0,18.335,True
+verlander_01,verlander,overhand,side (3B),False,0.2,21.627,True
+pivetta_01,pivetta,overhand,"side (1B, bullpen)",False,0.0,25.834,True
+berrios_01,berrios,three_quarter,"back (behind the mound, bullpen)",True,0.8,32.944,False
+musgrove_01,musgrove,three_quarter,front-diagonal (outfield warm-up),False,0.0,35.999,False
+gilbert_01,gilbert,three_quarter,side-to-front,True,0.0,37.663,False
+bautista_01,bautista,overhand,back-diagonal (handheld),False,1.0,40.282,False
+sandlin_01,sandlin,low,side (3B),False,1.0,51.929,False
+doval_01,doval,low,"front-diagonal (behind home, 1B side)",True,0.0,58.35,False
+cimber_01,cimber,low,front,False,1.0,60.799,False
+tong_01,tong,overhand,front-diagonal,True,0.0,66.798,False

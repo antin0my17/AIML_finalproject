@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Raw and demo videos (personal info / copyright) — upload keypoints only
+data/raw_videos/
+data/output/
+*.mp4
+*.mov
+*.avi
+
+# Rebuilt by scripts (p1_2 -> p2)
+data/processed/
+data/dataset/
+
+# Python / editor
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Report drafts (contain test-video frames of the author)
+report/
+results/test/test_release_frames.jpg

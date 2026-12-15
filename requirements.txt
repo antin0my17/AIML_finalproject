@@ -1,0 +1,21 @@
+# Python 3.12.2
+# Install: pip install -r requirements.txt
+# (CPU-only torch is enough; for the smaller CPU wheel add
+#  --extra-index-url https://download.pytorch.org/whl/cpu)
+#
+# mediapipe 0.10.21 is pinned on purpose: p1 uses the legacy mp.solutions.pose API,
+# and this version requires numpy<2.
+# On Windows, mediapipe fails if its install path contains non-ASCII characters
+# (e.g. Korean folder names): create the virtual environment in an ASCII-only path.
+
+torch==2.15.0
+numpy==1.26.4
+pandas==3.0.6
+matplotlib==3.11.2
+scipy==1.17.1
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+scikit-learn==1.10.0
+pytubefix==11.4.0
+viser==1.1.1
+tqdm==4.70.1

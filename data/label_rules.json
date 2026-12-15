@@ -1,0 +1,31 @@
+{
+    "source": "Baseball Savant pitcher arm angle leaderboard (perspective=back, regular season, all pitchers; filter n_pitches >= 50 when looking at the distribution), data/statcast/arm_angles_<season>.csv",
+    "definition": "Angle of the shoulder-to-ball line at release relative to horizontal, seen from behind the catcher: 0 = sidearm, 90 = straight over the top.",
+    "bands_deg": {
+        "low": [
+            -90,
+            20
+        ],
+        "three_quarter": [
+            30,
+            45
+        ],
+        "overhand": [
+            50,
+            90
+        ]
+    },
+    "excluded_gaps_deg": [
+        [
+            20,
+            30
+        ],
+        [
+            45,
+            50
+        ]
+    ],
+    "season_rule": "Use the arm angle of the season the video was filmed (from the title, description, uniform or upload date), not a multi-season average: it is the closest measurement of the pitch in the video. If the season cannot be told, use the most recent season available and say so in the clip note. Savant arm angles start in 2020; for older videos use the 2020 value (nearest season) and say so.",
+    "note": "Clips whose season-matched arm angle falls in a gap are not used for training (split=ambiguous). They are kept for analysis, e.g. valdez_01 (2023: 49.1, other seasons ~42), skubal_01 (2024: 48.1).",
+    "history": "2026-12-12: overhand lowered from >=55 to >=50 deg (gap 45-55 -> 45-50), before any final results. Reason: >=55 covered only 6% of 2025 MLB pitchers (n_pitches>=50), so pitchers commonly seen as overhand, e.g. Verlander (2022: 52.0, ~90th percentile), fell in the gap. >=50 is the top 13%. No training label changed; verlander_01 moved from ambiguous to train."
+}

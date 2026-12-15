@@ -1,0 +1,16 @@
+Model: final_mlp.pth | preprocessing config: {'time_norm': True, 'view_norm': True, 'n_frames': 90, 'pre': 0.5, 'post': 0.3, 'seq_length': 30, 'stride': 15, 'flip_aug': True}
+OK self__self_low_1.npy                     true=low       pred=low       | overhand 0.36  three_quarter 0.00  low 0.64 | 5 windows
+OK self__self_low_2.npy                     true=low       pred=low       | overhand 0.32  three_quarter 0.00  low 0.68 | 5 windows
+OK self__self_low_3.npy                     true=low       pred=low       | overhand 0.16  three_quarter 0.00  low 0.84 | 5 windows
+XX self__self_low_4.npy                     true=low       pred=overhand  | overhand 0.85  three_quarter 0.01  low 0.14 | 5 windows
+XX self__self_low_5.npy                     true=low       pred=overhand  | overhand 0.71  three_quarter 0.08  low 0.21 | 5 windows
+OK self__self_overhand_1.npy                true=overhand  pred=overhand  | overhand 0.97  three_quarter 0.00  low 0.03 | 5 windows
+OK self__self_overhand_2.npy                true=overhand  pred=overhand  | overhand 0.94  three_quarter 0.00  low 0.06 | 5 windows
+OK self__self_overhand_3.npy                true=overhand  pred=overhand  | overhand 0.95  three_quarter 0.00  low 0.05 | 5 windows
+OK self__self_overhand_4.npy                true=overhand  pred=overhand  | overhand 0.97  three_quarter 0.01  low 0.02 | 5 windows
+XX self__self_threequarter_1.npy            true=three_quarter pred=overhand  | overhand 0.94  three_quarter 0.01  low 0.04 | 5 windows
+XX self__self_threequarter_2.npy            true=three_quarter pred=overhand  | overhand 0.91  three_quarter 0.03  low 0.06 | 5 windows
+XX self__self_threequarter_3.npy            true=three_quarter pred=overhand  | overhand 0.95  three_quarter 0.01  low 0.05 | 5 windows
+XX self__self_threequarter_4.npy            true=three_quarter pred=overhand  | overhand 0.95  three_quarter 0.01  low 0.04 | 5 windows
+
+Clip accuracy: 7/13 = 0.538

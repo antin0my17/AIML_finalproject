@@ -1,0 +1,96 @@
+clip_id,pitcher,label,y,split,view,throws,statcast_arm_angle,slowmo,n_windows,seed,pred,window_acc,p_overhand,p_three_quarter,p_low
+bautista_01,bautista,overhand,0,train,back-diagonal (handheld),R,57.7,False,5,0,three_quarter,0.0,0.026549214497208595,0.6571584939956665,0.31629225611686707
+brown_01,brown,overhand,0,train,side,R,57.4,False,5,0,three_quarter,0.4,0.3704114854335785,0.5480777025222778,0.08151079714298248
+burnes_01,burnes,three_quarter,1,train,side,R,43.4,False,5,0,three_quarter,0.8,0.34610846638679504,0.4750548005104065,0.17883670330047607
+cimber_01,cimber,low,2,train,front,R,-30.4,False,5,0,three_quarter,0.0,0.23189537227153778,0.7289682626724243,0.03913635015487671
+crochet_01,crochet,three_quarter,1,train,front-diagonal (3B side),L,35.0,False,5,0,low,0.4,0.0002580899163149297,0.37129443883895874,0.6284474730491638
+crochet_02,crochet,three_quarter,1,train,back-diagonal (1B side),L,35.0,False,5,0,overhand,0.0,0.7658066153526306,0.001005729311145842,0.23318760097026825
+doval_01,doval,low,2,train,"front-diagonal (behind home, 1B side)",R,18.5,True,5,0,three_quarter,0.0,0.39660775661468506,0.5787773132324219,0.024614905938506126
+gausman_01,gausman,three_quarter,1,train,side,R,38.4,False,5,0,three_quarter,0.8,0.16975191235542297,0.6966250538825989,0.13362303376197815
+gilbert_01,gilbert,three_quarter,1,train,side-to-front,R,40.2,True,5,0,low,0.0,0.29118555784225464,0.0062090386636555195,0.7026053667068481
+ginkel_01,ginkel,three_quarter,1,train,side (3B),R,40.7,False,5,0,three_quarter,0.8,0.1662534475326538,0.6204946637153625,0.21325191855430603
+hill_01,hill,low,2,train,side-diagonal (fan video),L,-17.1,False,5,0,low,0.4,0.1017841249704361,0.44654303789138794,0.45167288184165955
+lawrence_01,lawrence,low,2,train,side (3B),R,-4.7,False,5,0,low,0.8,0.06571505963802338,0.337825745344162,0.5964592099189758
+peralta_01,peralta,three_quarter,1,train,side (3B),R,35.7,False,5,0,three_quarter,1.0,0.026810988783836365,0.8310276865959167,0.14216136932373047
+pivetta_01,pivetta,overhand,0,train,"side (1B, bullpen)",R,56.6,False,5,0,low,0.4,0.4168890416622162,0.030598405748605728,0.5525124669075012
+rogers_01,rogers,low,2,train,side,R,-62.9,False,5,0,low,1.0,0.022355135530233383,0.01353510282933712,0.9641097187995911
+tong_01,tong,overhand,0,train,front-diagonal,R,64.3,True,5,0,low,0.0,0.04526446387171745,0.06528232246637344,0.8894532322883606
+topa_01,topa,low,2,train,side (3B),R,12.2,False,5,0,three_quarter,0.0,0.3573217988014221,0.6380891799926758,0.004589060787111521
+verlander_01,verlander,overhand,0,train,side (3B),R,52.0,False,5,0,three_quarter,0.2,0.2437046766281128,0.6021835207939148,0.15411172807216644
+yesavage_01,yesavage,overhand,0,train,side,R,63.2,False,5,0,three_quarter,0.0,0.13961000740528107,0.714250385761261,0.14613962173461914
+bautista_01,bautista,overhand,0,train,back-diagonal (handheld),R,57.7,False,5,1,three_quarter,0.0,0.13271960616111755,0.5400987863540649,0.3271816074848175
+brown_01,brown,overhand,0,train,side,R,57.4,False,5,1,overhand,0.6,0.4899199604988098,0.4475933909416199,0.0624866783618927
+burnes_01,burnes,three_quarter,1,train,side,R,43.4,False,5,1,three_quarter,1.0,0.15705625712871552,0.6626283526420593,0.18031534552574158
+cimber_01,cimber,low,2,train,front,R,-30.4,False,5,1,three_quarter,0.0,0.3094668984413147,0.6636256575584412,0.02690739370882511
+crochet_01,crochet,three_quarter,1,train,front-diagonal (3B side),L,35.0,False,5,1,low,0.4,0.0025183316320180893,0.3837665915489197,0.6137150526046753
+crochet_02,crochet,three_quarter,1,train,back-diagonal (1B side),L,35.0,False,5,1,overhand,0.0,0.8934850692749023,0.00016606261488050222,0.10634877532720566
+doval_01,doval,low,2,train,"front-diagonal (behind home, 1B side)",R,18.5,True,5,1,three_quarter,0.0,0.4615080952644348,0.5156565308570862,0.022835418581962585
+gausman_01,gausman,three_quarter,1,train,side,R,38.4,False,5,1,three_quarter,0.6,0.32778802514076233,0.4455639719963074,0.22664794325828552
+gilbert_01,gilbert,three_quarter,1,train,side-to-front,R,40.2,True,5,1,low,0.0,0.34504055976867676,0.002125969622284174,0.6528334617614746
+ginkel_01,ginkel,three_quarter,1,train,side (3B),R,40.7,False,5,1,three_quarter,0.8,0.25947222113609314,0.535625696182251,0.2049020230770111
+hill_01,hill,low,2,train,side-diagonal (fan video),L,-17.1,False,5,1,overhand,0.4,0.36703285574913025,0.2816651463508606,0.35130202770233154
+lawrence_01,lawrence,low,2,train,side (3B),R,-4.7,False,5,1,low,1.0,0.03440914303064346,0.2357161045074463,0.7298747301101685
+peralta_01,peralta,three_quarter,1,train,side (3B),R,35.7,False,5,1,three_quarter,1.0,0.01628178358078003,0.8616177439689636,0.12210048735141754
+pivetta_01,pivetta,overhand,0,train,"side (1B, bullpen)",R,56.6,False,5,1,low,0.4,0.42165476083755493,0.029062455520033836,0.5492827296257019
+rogers_01,rogers,low,2,train,side,R,-62.9,False,5,1,low,1.0,0.018896589055657387,0.0010866135125979781,0.980016827583313
+tong_01,tong,overhand,0,train,front-diagonal,R,64.3,True,5,1,low,0.0,0.1414807289838791,0.02395625039935112,0.8345630764961243
+topa_01,topa,low,2,train,side (3B),R,12.2,False,5,1,overhand,0.0,0.6259540319442749,0.3706057369709015,0.003440252738073468
+verlander_01,verlander,overhand,0,train,side (3B),R,52.0,False,5,1,three_quarter,0.2,0.26019006967544556,0.5983819365501404,0.14142799377441406
+yesavage_01,yesavage,overhand,0,train,side,R,63.2,False,5,1,overhand,0.6,0.6229760050773621,0.18481503427028656,0.19220896065235138
+bautista_01,bautista,overhand,0,train,back-diagonal (handheld),R,57.7,False,5,2,three_quarter,0.0,0.019815640524029732,0.7305212020874023,0.2496631145477295
+brown_01,brown,overhand,0,train,side,R,57.4,False,5,2,three_quarter,0.6,0.45085635781288147,0.4525664448738098,0.0965772420167923
+burnes_01,burnes,three_quarter,1,train,side,R,43.4,False,5,2,three_quarter,0.8,0.1751450002193451,0.6959608197212219,0.12889420986175537
+cimber_01,cimber,low,2,train,front,R,-30.4,False,5,2,three_quarter,0.0,0.2933676242828369,0.6677848100662231,0.038847584277391434
+crochet_01,crochet,three_quarter,1,train,front-diagonal (3B side),L,35.0,False,5,2,low,0.4,0.0004637826350517571,0.37378236651420593,0.6257538795471191
+crochet_02,crochet,three_quarter,1,train,back-diagonal (1B side),L,35.0,False,5,2,overhand,0.0,0.8955715298652649,0.001995568862184882,0.10243286192417145
+doval_01,doval,low,2,train,"front-diagonal (behind home, 1B side)",R,18.5,True,5,2,three_quarter,0.0,0.36729884147644043,0.6186356544494629,0.014065444469451904
+gausman_01,gausman,three_quarter,1,train,side,R,38.4,False,5,2,overhand,0.4,0.5081647634506226,0.329990416765213,0.1618448793888092
+gilbert_01,gilbert,three_quarter,1,train,side-to-front,R,40.2,True,5,2,low,0.0,0.2810894846916199,0.005218458827584982,0.7136920690536499
+ginkel_01,ginkel,three_quarter,1,train,side (3B),R,40.7,False,5,2,three_quarter,1.0,0.05107072740793228,0.7561399936676025,0.1927892565727234
+hill_01,hill,low,2,train,side-diagonal (fan video),L,-17.1,False,5,2,low,0.4,0.2940293550491333,0.28539299964904785,0.4205777049064636
+lawrence_01,lawrence,low,2,train,side (3B),R,-4.7,False,5,2,three_quarter,0.0,0.09279201924800873,0.5919458866119385,0.3152620792388916
+peralta_01,peralta,three_quarter,1,train,side (3B),R,35.7,False,5,2,three_quarter,1.0,0.012657342478632927,0.8801684379577637,0.10717419534921646
+pivetta_01,pivetta,overhand,0,train,"side (1B, bullpen)",R,56.6,False,5,2,low,0.0,0.14374731481075287,0.10998199135065079,0.7462707161903381
+rogers_01,rogers,low,2,train,side,R,-62.9,False,5,2,low,1.0,0.08697418123483658,0.0018885508179664612,0.9111374020576477
+tong_01,tong,overhand,0,train,front-diagonal,R,64.3,True,5,2,low,0.0,0.15500566363334656,0.018509047105908394,0.826485276222229
+topa_01,topa,low,2,train,side (3B),R,12.2,False,5,2,three_quarter,0.0,0.32901081442832947,0.6596487760543823,0.01134034339338541
+verlander_01,verlander,overhand,0,train,side (3B),R,52.0,False,5,2,three_quarter,0.4,0.28763845562934875,0.5308916568756104,0.1814698874950409
+yesavage_01,yesavage,overhand,0,train,side,R,63.2,False,5,2,three_quarter,0.4,0.3129816949367523,0.4833618700504303,0.20365643501281738
+bautista_01,bautista,overhand,0,train,back-diagonal (handheld),R,57.7,False,5,3,three_quarter,0.0,0.050975698977708817,0.5065513849258423,0.44247299432754517
+brown_01,brown,overhand,0,train,side,R,57.4,False,5,3,overhand,0.6,0.5075995326042175,0.40373262763023376,0.0886678621172905
+burnes_01,burnes,three_quarter,1,train,side,R,43.4,False,5,3,three_quarter,0.8,0.24501819908618927,0.6574989557266235,0.09748290479183197
+cimber_01,cimber,low,2,train,front,R,-30.4,False,5,3,three_quarter,0.0,0.27765074372291565,0.6661434173583984,0.05620579794049263
+crochet_01,crochet,three_quarter,1,train,front-diagonal (3B side),L,35.0,False,5,3,low,0.4,0.001456795260310173,0.39123621582984924,0.6073070764541626
+crochet_02,crochet,three_quarter,1,train,back-diagonal (1B side),L,35.0,False,5,3,overhand,0.0,0.9320236444473267,7.970078149810433e-05,0.06789667904376984
+doval_01,doval,low,2,train,"front-diagonal (behind home, 1B side)",R,18.5,True,5,3,overhand,0.0,0.6298639178276062,0.33039912581443787,0.039736904203891754
+gausman_01,gausman,three_quarter,1,train,side,R,38.4,False,5,3,three_quarter,0.4,0.3197808265686035,0.3401445150375366,0.34007465839385986
+gilbert_01,gilbert,three_quarter,1,train,side-to-front,R,40.2,True,5,3,low,0.0,0.2663387060165405,0.019186194986104965,0.7144750356674194
+ginkel_01,ginkel,three_quarter,1,train,side (3B),R,40.7,False,5,3,three_quarter,1.0,0.22433467209339142,0.5938248634338379,0.1818404644727707
+hill_01,hill,low,2,train,side-diagonal (fan video),L,-17.1,False,5,3,low,0.6,0.3286115229129791,0.2679043710231781,0.4034841060638428
+lawrence_01,lawrence,low,2,train,side (3B),R,-4.7,False,5,3,low,0.6,0.15058276057243347,0.3301422595977783,0.5192750096321106
+peralta_01,peralta,three_quarter,1,train,side (3B),R,35.7,False,5,3,three_quarter,0.8,0.24750085175037384,0.5400353670120239,0.21246381103992462
+pivetta_01,pivetta,overhand,0,train,"side (1B, bullpen)",R,56.6,False,5,3,overhand,0.8,0.47593122720718384,0.05437234044075012,0.46969637274742126
+rogers_01,rogers,low,2,train,side,R,-62.9,False,5,3,low,1.0,0.00416178721934557,7.127458229660988e-05,0.995766818523407
+tong_01,tong,overhand,0,train,front-diagonal,R,64.3,True,5,3,low,0.0,0.06503476202487946,0.03052568808197975,0.9044395685195923
+topa_01,topa,low,2,train,side (3B),R,12.2,False,5,3,overhand,0.0,0.6953682899475098,0.2999134659767151,0.004718252923339605
+verlander_01,verlander,overhand,0,train,side (3B),R,52.0,False,5,3,three_quarter,0.4,0.3891562819480896,0.40580862760543823,0.20503513514995575
+yesavage_01,yesavage,overhand,0,train,side,R,63.2,False,5,3,three_quarter,0.0,0.14850552380084991,0.653816819190979,0.19767765700817108
+bautista_01,bautista,overhand,0,train,back-diagonal (handheld),R,57.7,False,5,4,three_quarter,0.2,0.14372316002845764,0.5440176725387573,0.31225913763046265
+brown_01,brown,overhand,0,train,side,R,57.4,False,5,4,overhand,0.6,0.5150336027145386,0.4264005720615387,0.05856584385037422
+burnes_01,burnes,three_quarter,1,train,side,R,43.4,False,5,4,three_quarter,0.8,0.23973043262958527,0.6474250555038452,0.11284448951482773
+cimber_01,cimber,low,2,train,front,R,-30.4,False,5,4,three_quarter,0.0,0.3069458305835724,0.6308068037033081,0.06224731355905533
+crochet_01,crochet,three_quarter,1,train,front-diagonal (3B side),L,35.0,False,5,4,low,0.4,0.0007791593088768423,0.3943254351615906,0.6048954129219055
+crochet_02,crochet,three_quarter,1,train,back-diagonal (1B side),L,35.0,False,5,4,overhand,0.0,0.9531499147415161,9.894700633594766e-05,0.04675120860338211
+doval_01,doval,low,2,train,"front-diagonal (behind home, 1B side)",R,18.5,True,5,4,overhand,0.0,0.4888075292110443,0.486766517162323,0.02442588284611702
+gausman_01,gausman,three_quarter,1,train,side,R,38.4,False,5,4,overhand,0.2,0.42421427369117737,0.3407234847545624,0.23506221175193787
+gilbert_01,gilbert,three_quarter,1,train,side-to-front,R,40.2,True,5,4,low,0.0,0.34301677346229553,0.0052558924071490765,0.6517273187637329
+ginkel_01,ginkel,three_quarter,1,train,side (3B),R,40.7,False,5,4,three_quarter,0.6,0.31369438767433167,0.5648968815803528,0.12140876054763794
+hill_01,hill,low,2,train,side-diagonal (fan video),L,-17.1,False,5,4,overhand,0.4,0.3776250183582306,0.25149229168891907,0.37088268995285034
+lawrence_01,lawrence,low,2,train,side (3B),R,-4.7,False,5,4,three_quarter,0.2,0.1537626087665558,0.4774014353752136,0.368835985660553
+peralta_01,peralta,three_quarter,1,train,side (3B),R,35.7,False,5,4,three_quarter,1.0,0.07045306265354156,0.7849322557449341,0.14461466670036316
+pivetta_01,pivetta,overhand,0,train,"side (1B, bullpen)",R,56.6,False,5,4,low,0.4,0.37692785263061523,0.04113191366195679,0.5819401741027832
+rogers_01,rogers,low,2,train,side,R,-62.9,False,5,4,low,1.0,0.02062930539250374,0.0033799163065850735,0.9759907722473145
+tong_01,tong,overhand,0,train,front-diagonal,R,64.3,True,5,4,low,0.2,0.1941966563463211,0.025656595826148987,0.7801467776298523
+topa_01,topa,low,2,train,side (3B),R,12.2,False,5,4,three_quarter,0.0,0.30172431468963623,0.6958113312721252,0.002464389894157648
+verlander_01,verlander,overhand,0,train,side (3B),R,52.0,False,5,4,three_quarter,0.4,0.4051022529602051,0.4228169322013855,0.17208078503608704
+yesavage_01,yesavage,overhand,0,train,side,R,63.2,False,5,4,overhand,0.6,0.4544992446899414,0.3913241922855377,0.15417666733264923

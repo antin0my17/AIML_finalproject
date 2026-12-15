@@ -1,0 +1,22 @@
+{
+  "seed": 0,
+  "epochs": 30,
+  "batch_size": 16,
+  "lr": 0.001,
+  "n_windows": 280,
+  "labels": {
+    "overhand": 0,
+    "three_quarter": 1,
+    "low": 2
+  },
+  "preprocessing": {
+    "time_norm": true,
+    "view_norm": true,
+    "n_frames": 90,
+    "pre": 0.5,
+    "post": 0.3,
+    "seq_length": 30,
+    "stride": 15,
+    "flip_aug": true
+  }
+}

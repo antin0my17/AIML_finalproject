@@ -1,0 +1,811 @@
+clip_id,pitcher,label,y,split,view,throws,statcast_arm_angle,slowmo,n_windows,seed,fold,p_overhand,p_three_quarter,p_low
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,bautista,0.018331950530409813,0.058244407176971436,0.923423707485199
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,bautista,0.7747562527656555,0.009831774048507214,0.21541200578212738
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,bautista,0.8936741352081299,0.10632427036762238,1.5459027054021135e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,bautista,0.921653687953949,0.030320296064019203,0.04802600294351578
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,bautista,0.07208512723445892,0.12070132046937943,0.8072136044502258
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,bautista,0.014818329364061356,0.3466350734233856,0.6385465860366821
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,berrios,0.01067507266998291,0.22437407076358795,0.7649508714675903
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,berrios,0.47910454869270325,0.010999741032719612,0.5098956823348999
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,berrios,0.9997853636741638,0.00021463628218043596,4.844343814980334e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,berrios,0.8266533017158508,0.04687906801700592,0.1264677345752716
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,berrios,0.11550875753164291,0.472125768661499,0.41236549615859985
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,berrios,0.059225864708423615,0.0899210199713707,0.8508531451225281
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,brown,0.0106649873778224,0.3377547562122345,0.6515802145004272
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,brown,0.0534464567899704,0.00021779310191050172,0.9463357925415039
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,brown,0.9999512434005737,4.873967554885894e-05,4.8721009449081976e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,brown,0.9484522938728333,0.010390417650341988,0.04115729033946991
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,brown,0.08814504742622375,0.7707197666168213,0.14113517105579376
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,brown,0.00012222552322782576,0.5638335347175598,0.436044305562973
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,bummer,0.0032771907281130552,0.058264125138521194,0.9384586811065674
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,bummer,0.6835645437240601,0.10461582243442535,0.2118195742368698
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,bummer,0.9996657371520996,0.0003342907002661377,5.745308939708593e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,bummer,0.8386038541793823,0.010040158405900002,0.1513560563325882
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,bummer,0.036724675446748734,0.15162454545497894,0.8116507530212402
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,bummer,0.06713096797466278,0.3876497149467468,0.545219361782074
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,burnes,0.004327449947595596,0.17656533420085907,0.8191072344779968
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,burnes,0.4495505392551422,1.5325167623814195e-06,0.550447940826416
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,burnes,0.9999752044677734,2.474552638886962e-05,1.0522825943937164e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,burnes,0.974635660648346,0.00874658115208149,0.016617758199572563
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,burnes,0.3193639814853668,0.2216467410326004,0.45898932218551636
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,burnes,5.990979843772948e-05,0.04102711379528046,0.9589129686355591
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,cimber,0.00908220186829567,0.23653064668178558,0.7543871402740479
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,cimber,0.003546976251527667,5.95511264691595e-05,0.9963935017585754
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,cimber,0.9993877410888672,0.0006121352198533714,1.0477552336851659e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,cimber,0.9277762770652771,0.05674602836370468,0.015477728098630905
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,cimber,0.5393752455711365,0.4027016758918762,0.05792299658060074
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,cimber,0.0011147258337587118,0.34412115812301636,0.6547641754150391
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,crochet,0.8145690560340881,0.015767905861139297,0.16966308653354645
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,crochet,0.04747561365365982,5.123567461851053e-06,0.9525192975997925
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,crochet,0.9999998807907104,1.015945443327837e-07,1.445182529202782e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,crochet,0.9889551997184753,0.00033977345447055995,0.010705011896789074
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,crochet,0.9065918326377869,0.044557441025972366,0.04885069653391838
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,crochet,0.00010272031067870557,0.9841234087944031,0.015773823484778404
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,doval,0.4680302143096924,0.5318970084190369,7.272068614838645e-05
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,doval,0.9997681975364685,0.00023033194884192199,1.3798455711366842e-06
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,doval,0.9999951124191284,4.884937425231328e-06,3.4596595441507336e-18
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,doval,0.9904533624649048,0.009462966583669186,8.370381692657247e-05
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,doval,0.04904633387923241,0.9509267807006836,2.6824191081686877e-05
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,doval,0.0001306223712163046,0.007826441898941994,0.9920429587364197
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,gausman,0.12077690660953522,0.17883001267910004,0.7003930807113647
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,gausman,0.37497830390930176,0.00037171939038671553,0.6246499419212341
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,gausman,1.0,8.933792039478305e-10,3.4576630295914124e-15
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,gausman,0.9984546899795532,9.730121382744983e-05,0.0014480517711490393
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,gausman,0.2570013999938965,0.5910407900810242,0.15195786952972412
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,gausman,0.00304615031927824,0.357601135969162,0.6393526792526245
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,gilbert,0.009502202272415161,6.033556201145984e-05,0.9904374480247498
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,gilbert,0.010233798064291477,3.0348687118930684e-07,0.9897658228874207
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,gilbert,0.9983610510826111,0.0016388802323490381,8.051904387684772e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,gilbert,0.9693330526351929,0.015965718775987625,0.014701247215270996
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,gilbert,0.6938900947570801,0.007352076005190611,0.2987578511238098
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,gilbert,0.03630945459008217,0.10866204649209976,0.855028510093689
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,ginkel,0.05249762535095215,0.7248279452323914,0.22267435491085052
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,ginkel,0.963958740234375,0.000732016284018755,0.0353093147277832
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,ginkel,0.9477948546409607,0.05220513418316841,2.0307273917996582e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,ginkel,0.8450673818588257,0.13335126638412476,0.021581340581178665
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,ginkel,0.13284507393836975,0.608927309513092,0.258227676153183
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,ginkel,0.00041119291563518345,0.05978529900312424,0.9398034811019897
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,hill,0.02712724171578884,0.9037336707115173,0.06913898140192032
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,hill,0.9425923228263855,0.00036096261464990675,0.0570468008518219
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,hill,0.9999998807907104,1.0514348502965731e-07,1.3090164057414679e-14
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,hill,0.9929167032241821,0.0025708286557346582,0.004512403160333633
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,hill,0.24611863493919373,0.5566427707672119,0.19723862409591675
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,hill,0.0153569420799613,0.3812953233718872,0.6033477187156677
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,kershaw,0.06599657982587814,0.168775275349617,0.7652280926704407
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,kershaw,0.10450449585914612,0.0020366886164993048,0.8934588432312012
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,kershaw,0.9289263486862183,0.07107360661029816,6.580881617423984e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,kershaw,0.8684328198432922,0.03374076634645462,0.09782642126083374
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,kershaw,0.4354721009731293,0.5374434590339661,0.02708437852561474
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,kershaw,0.00031150758150033653,0.6709869503974915,0.32870152592658997
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,lawrence,0.01833316683769226,0.05916865915060043,0.9224981665611267
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,lawrence,0.7438872456550598,5.0659178668865934e-05,0.2560621201992035
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,lawrence,0.9999982118606567,1.7926438431459246e-06,5.4699422075144e-12
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,lawrence,0.8812427520751953,0.012788568623363972,0.10596872866153717
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,lawrence,0.1354733258485794,0.21078020334243774,0.653746485710144
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,lawrence,0.0013549095019698143,0.7665113210678101,0.23213371634483337
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,musgrove,0.04016837850213051,0.2990013360977173,0.6608302593231201
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,musgrove,0.16969755291938782,1.971161509572994e-05,0.8302827477455139
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,musgrove,0.9997139573097229,0.0002859707165043801,1.190408549511801e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,musgrove,0.718035876750946,0.08878928422927856,0.19317477941513062
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,musgrove,0.5779274106025696,0.3972126543521881,0.024859987199306488
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,musgrove,0.0014430044684559107,0.03429851308465004,0.9642584919929504
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,peralta,0.01768171787261963,0.22257134318351746,0.7597469091415405
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,peralta,0.8206186294555664,0.0008813086897134781,0.17850008606910706
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,peralta,0.9999924898147583,7.537515557487495e-06,5.2920747645179844e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,peralta,0.8985182642936707,0.024002555757761,0.07747920602560043
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,peralta,0.058196116238832474,0.3954703211784363,0.5463335514068604
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,peralta,0.03445686399936676,0.45037275552749634,0.5151703953742981
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,pivetta,0.002668164437636733,0.0349297821521759,0.9624020457267761
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,pivetta,0.001411480363458395,5.9065630921395496e-05,0.9985294342041016
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,pivetta,1.0,2.6805212272051904e-08,2.8454647492404117e-12
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,pivetta,0.7948787212371826,0.02070746012032032,0.18441389501094818
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,pivetta,0.025125987827777863,0.23991164565086365,0.7349624037742615
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,pivetta,0.004553027451038361,0.9461596608161926,0.049287278205156326
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,pressly,0.011627286672592163,0.8329352140426636,0.15543749928474426
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,pressly,0.3560512363910675,4.352506948634982e-05,0.6439052224159241
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,pressly,0.9999079704284668,9.205804235534742e-05,1.0932979348232674e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,pressly,0.8670493364334106,0.028380393981933594,0.10457027703523636
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,pressly,0.26595667004585266,0.49230191111564636,0.24174141883850098
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,pressly,0.00019640098616946489,0.6642358303070068,0.33556777238845825
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,rogers,0.018060164526104927,0.048988670110702515,0.9329511523246765
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,rogers,0.7500987648963928,0.0002774149470496923,0.2496238350868225
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,rogers,0.9998325109481812,0.00016741806757636368,1.182927922283028e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,rogers,0.9408112168312073,0.0415026992559433,0.017686033621430397
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,rogers,0.6518484950065613,0.17888090014457703,0.1692706048488617
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,rogers,0.00010476251190993935,0.1754508763551712,0.8244442939758301
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,sale,0.006236569490283728,0.24656210839748383,0.7472013235092163
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,sale,0.22553478181362152,0.00651724124327302,0.7679480314254761
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,sale,0.9962698221206665,0.0037301837000995874,1.0536717054421274e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,sale,0.9335812926292419,0.019540825858712196,0.04687784984707832
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,sale,0.05385914444923401,0.28463074564933777,0.6615100502967834
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,sale,0.07072831690311432,0.22793149948120117,0.7013401985168457
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,sandlin,0.017948457971215248,0.20776590704917908,0.7742856740951538
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,sandlin,0.11990125477313995,0.00013559049693867564,0.8799631595611572
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,sandlin,0.9795540571212769,0.020445985719561577,2.955602340648511e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,sandlin,0.7295678853988647,0.12640143930912018,0.14403071999549866
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,sandlin,0.33626919984817505,0.6128023266792297,0.050928421318531036
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,sandlin,0.0011862049577757716,0.037528082728385925,0.9612857103347778
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,snell,0.003717822954058647,0.8966864943504333,0.09959563612937927
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,snell,0.9741042852401733,1.4236822607927024e-05,0.025881504639983177
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,snell,0.9991146922111511,0.0008852588944137096,5.1809823098381e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,snell,0.47130855917930603,0.27790847420692444,0.2507829964160919
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,snell,0.14816613495349884,0.7674323916435242,0.08440151065587997
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,snell,0.0003590706910472363,0.34042108058929443,0.6592198610305786
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,suarez,0.06995296478271484,0.127768412232399,0.8022786378860474
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,suarez,0.7841506004333496,4.296255610825028e-06,0.21584510803222656
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,suarez,0.9999788999557495,2.1099056539242156e-05,5.903918465222091e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,suarez,0.9750790596008301,6.691018643323332e-05,0.024854036048054695
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,suarez,0.8262019753456116,0.023327099159359932,0.15047091245651245
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,suarez,0.0030217606108635664,0.5392833352088928,0.4576948583126068
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,tong,0.0003065638884436339,0.20820637047290802,0.7914870381355286
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,tong,0.00866068433970213,0.0009553888812661171,0.9903838634490967
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,tong,0.999997615814209,2.4334362933586817e-06,1.9860909791780124e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,tong,0.9679902195930481,0.02060481533408165,0.011405064724385738
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,tong,0.10236284136772156,0.5632988214492798,0.33433833718299866
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,tong,0.00037702679401263595,0.1870855689048767,0.812537431716919
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,topa,0.007719931658357382,0.26024991273880005,0.7320302128791809
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,topa,0.9617390036582947,7.057885227368388e-07,0.03826026991009712
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,topa,0.9989790916442871,0.001020996831357479,2.7217164078052747e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,topa,0.8671400547027588,0.029515137895941734,0.10334476828575134
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,topa,0.07317867130041122,0.1866065412759781,0.7402147650718689
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,topa,0.004806328099220991,0.2922535836696625,0.7029401063919067
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,verlander,0.0022895734291523695,0.7451891899108887,0.25252118706703186
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,verlander,0.20718839764595032,7.447792449966073e-05,0.7927371263504028
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,verlander,0.9998810291290283,0.00011896979412995279,4.731376956890188e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,verlander,0.5363244414329529,0.07384701073169708,0.38982853293418884
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,verlander,0.020553013309836388,0.8013954758644104,0.17805151641368866
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,verlander,0.0004918584018014371,0.6601712107658386,0.33933696150779724
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,0,yesavage,0.004789232276380062,0.4368269443511963,0.5583838820457458
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,0,yesavage,0.8470453023910522,4.596459257300012e-05,0.1529088169336319
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,0,yesavage,0.9999314546585083,6.853976083220914e-05,1.582525332999296e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,0,yesavage,0.9806694388389587,0.0023746767546981573,0.016955843195319176
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,0,yesavage,0.0118795121088624,0.6593306064605713,0.3287898898124695
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,0,yesavage,6.655803008470684e-05,0.28116390109062195,0.7187695503234863
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,bautista,0.0016282115830108523,0.6595792174339294,0.3387925922870636
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,bautista,0.004426692612469196,9.442555892746896e-06,0.9955638647079468
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,bautista,0.9999275207519531,7.246348104672506e-05,2.3145030780824527e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,bautista,0.8600678443908691,0.00011937647650483996,0.13981276750564575
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,bautista,0.06727553904056549,0.9079881906509399,0.024736179038882256
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,bautista,0.00522947870194912,0.7929552793502808,0.20181529223918915
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,berrios,0.01210314966738224,0.22160962224006653,0.7662872076034546
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,berrios,0.009426061995327473,1.0238096365355887e-05,0.9905636310577393
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,berrios,1.0,9.646738519109022e-09,2.5110432830266483e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,berrios,0.9990106821060181,2.2099315174273215e-05,0.00096710684010759
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,berrios,0.0322425402700901,0.009737332351505756,0.9580200910568237
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,berrios,0.0029207724146544933,0.21150019764900208,0.7855790853500366
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,brown,0.011443164199590683,0.5066105127334595,0.48194628953933716
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,brown,0.07785887271165848,0.2141769379377365,0.7079641819000244
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,brown,0.9987561702728271,0.0012315097264945507,1.2224574675201438e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,brown,0.9672547578811646,5.9944050008198246e-05,0.032685261219739914
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,brown,0.35415923595428467,0.4868716597557068,0.15896913409233093
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,brown,0.007876655086874962,0.1282530575990677,0.8638702630996704
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,bummer,0.003929077181965113,0.29879525303840637,0.6972756385803223
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,bummer,0.9667409062385559,0.0024875288363546133,0.03077157773077488
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,bummer,0.9999862909317017,1.3719729395234026e-05,5.2683701845523956e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,bummer,0.5463212728500366,0.00016044032236095518,0.45351821184158325
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,bummer,0.0051019820384681225,0.8947305679321289,0.10016751289367676
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,bummer,0.00039316629408858716,0.9657024145126343,0.03390447422862053
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,burnes,0.027269981801509857,0.3366915285587311,0.6360384225845337
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,burnes,0.398000568151474,4.559446551866131e-06,0.6019948720932007
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,burnes,0.9999995231628418,5.246454861662642e-07,4.0861236616507313e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,burnes,0.7907639741897583,0.00020970837795175612,0.2090262472629547
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,burnes,0.009179048240184784,0.9362035989761353,0.054617397487163544
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,burnes,0.001160215586423874,0.3897329568862915,0.6091067790985107
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,cimber,0.002546935575082898,0.021058890968561172,0.9763942360877991
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,cimber,0.015722084790468216,0.00039752942393533885,0.983880341053009
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,cimber,0.9994031190872192,0.0005968656041659415,1.3011817401320513e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,cimber,0.9901483654975891,1.857295683294069e-05,0.009833099320530891
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,cimber,0.11676325649023056,0.37264731526374817,0.5105894207954407
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,cimber,0.27123674750328064,0.5057440996170044,0.22301919758319855
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,crochet,0.919735848903656,0.005283709149807692,0.0749804675579071
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,crochet,0.23047974705696106,2.7330220291332807e-06,0.7695174813270569
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,crochet,1.0,1.9852956611998707e-08,6.2494198184437355e-12
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,crochet,0.9995506405830383,2.9497904563413613e-08,0.00044928392162546515
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,crochet,0.9670460224151611,0.016811776906251907,0.016142237931489944
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,crochet,3.386046955711208e-05,0.9788139462471008,0.02115216664969921
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,doval,0.11258219182491302,0.8556278347969055,0.031789980828762054
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,doval,0.9990103244781494,4.16729089920409e-05,0.0009480125736445189
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,doval,0.9995537400245667,0.0004462836659513414,1.8548567196075005e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,doval,0.9918888211250305,3.3115290420937527e-07,0.008110834285616875
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,doval,0.031757522374391556,0.9681171178817749,0.00012538739247247577
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,doval,0.0025457246229052544,0.8184409737586975,0.17901340126991272
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,gausman,0.1580488383769989,0.010965583845973015,0.8309855461120605
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,gausman,0.05151613429188728,0.0009392114006914198,0.9475446343421936
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,gausman,1.0,1.0587314136500936e-08,2.0278112522476022e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,gausman,0.9923099279403687,1.8857967006624676e-05,0.007671297062188387
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,gausman,0.3120786249637604,0.3384036123752594,0.34951773285865784
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,gausman,0.0014388414565473795,0.8468889594078064,0.15167224407196045
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,gilbert,0.001864369958639145,2.9814344088663347e-05,0.9981057643890381
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,gilbert,0.07017620652914047,3.597929421061963e-08,0.9298238158226013
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,gilbert,0.9998399019241333,0.00015991494001355022,6.510850880658836e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,gilbert,0.7896394729614258,0.0025248718447983265,0.2078355848789215
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,gilbert,0.03239811211824417,0.021949216723442078,0.9456527233123779
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,gilbert,0.017688240855932236,0.03601353242993355,0.9462981820106506
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,ginkel,0.01609695516526699,0.8609821200370789,0.12292088568210602
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,ginkel,0.3716678321361542,0.00031955246231518686,0.6280125975608826
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,ginkel,0.9999997615814209,2.0373401810047653e-07,2.5214945149204526e-12
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,ginkel,0.9535290598869324,0.00045076111564412713,0.04602014273405075
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,ginkel,0.05313253775238991,0.8487572073936462,0.09811025857925415
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,ginkel,0.0012910212390124798,0.4587428867816925,0.5399660468101501
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,hill,0.013979598879814148,0.6606504321098328,0.32537001371383667
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,hill,0.4509580731391907,0.00493161054328084,0.5441103577613831
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,hill,0.9969735145568848,0.0030264505185186863,4.308095213900742e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,hill,0.9075783491134644,0.007272913586348295,0.08514875173568726
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,hill,0.076326385140419,0.8555053472518921,0.0681682676076889
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,hill,0.0004747268103528768,0.7208460569381714,0.2786792516708374
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,kershaw,0.5671883821487427,0.09095752239227295,0.34185412526130676
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,kershaw,0.009613842703402042,0.00034679711097851396,0.9900392889976501
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,kershaw,0.9999704360961914,2.958413642772939e-05,3.37333850089494e-12
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,kershaw,0.9911198019981384,0.00013137391943018883,0.00874877069145441
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,kershaw,0.8236008882522583,0.1655355542898178,0.010863644070923328
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,kershaw,0.00016393951955251396,0.9694273471832275,0.03040863387286663
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,lawrence,0.013989509083330631,0.8362361788749695,0.14977437257766724
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,lawrence,0.43015873432159424,0.00027231837157160044,0.569568932056427
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,lawrence,0.9999997615814209,2.5929122671186633e-07,5.4296740714665503e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,lawrence,0.9991069436073303,8.205262815863534e-07,0.0008922070846892893
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,lawrence,0.10837038606405258,0.8821218013763428,0.00950777716934681
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,lawrence,0.0012735121417790651,0.7809481620788574,0.2177782952785492
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,musgrove,0.0024365864228457212,0.023843906819820404,0.9737194776535034
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,musgrove,0.01924111321568489,6.657427888967504e-07,0.9807583093643188
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,musgrove,0.9999998807907104,6.23254052811717e-08,9.941050566552537e-15
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,musgrove,0.9455012083053589,0.0002797211636789143,0.05421906337141991
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,musgrove,0.050404831767082214,0.6360026597976685,0.31359246373176575
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,musgrove,0.0032336891163140535,0.9388283491134644,0.05793794244527817
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,peralta,0.021887391805648804,0.5157693028450012,0.46234336495399475
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,peralta,0.5885652899742126,0.002791613806039095,0.40864309668540955
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,peralta,0.9999998807907104,6.011877218270456e-08,1.2918543838835728e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,peralta,0.917130172252655,2.704108555917628e-05,0.0828428864479065
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,peralta,0.04254038631916046,0.5308051109313965,0.42665448784828186
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,peralta,0.004417169373482466,0.8894415497779846,0.10614122450351715
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,pivetta,0.006183261517435312,0.4209028482437134,0.5729139447212219
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,pivetta,0.005133724305778742,0.018122771754860878,0.9767434597015381
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,pivetta,1.0,2.351039585235526e-09,1.4347685366178364e-12
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,pivetta,0.9793262481689453,0.00042915871017612517,0.020244650542736053
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,pivetta,0.018953295424580574,0.8465794920921326,0.134467214345932
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,pivetta,0.00046298711095005274,0.11737219989299774,0.8821647763252258
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,pressly,0.012191555462777615,0.01986537128686905,0.9679430723190308
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,pressly,0.5723787546157837,0.001789000816643238,0.42583227157592773
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,pressly,0.9999998807907104,1.1386624976239546e-07,1.5345268418465592e-16
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,pressly,0.9909165501594543,9.91831075225491e-06,0.009073531255126
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,pressly,0.15016765892505646,0.5370428562164307,0.3127894997596741
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,pressly,0.011777794919908047,0.6301568150520325,0.3580653965473175
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,rogers,0.010685646906495094,0.11116907745599747,0.8781453371047974
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,rogers,0.9648630619049072,2.6541400075075217e-05,0.03511035814881325
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,rogers,0.9941174983978271,0.005878239404410124,4.282438112568343e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,rogers,0.9793510437011719,8.559664274798706e-05,0.020563382655382156
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,rogers,0.09523749351501465,0.32782989740371704,0.5769326090812683
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,rogers,0.008282401598989964,0.02448183484375477,0.9672356843948364
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,sale,0.02096065692603588,0.1796712577342987,0.7993680834770203
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,sale,0.9990922212600708,4.9895541451405734e-05,0.0008578578126616776
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,sale,0.9989594221115112,0.0010405776556581259,6.305306277099021e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,sale,0.9969398975372314,2.0675045107054757e-06,0.0030580998864024878
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,sale,0.02499736286699772,0.8811436891555786,0.0938589796423912
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,sale,1.6846664948388934e-05,0.0429987795650959,0.9569843411445618
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,sandlin,0.43628132343292236,0.29939329624176025,0.26432541012763977
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,sandlin,0.002857572166249156,0.00012915652769152075,0.9970132112503052
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,sandlin,1.0,1.0592933648301273e-11,5.4308791350762137e-14
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,sandlin,0.9922817349433899,6.523830961668864e-06,0.0077117448672652245
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,sandlin,0.24270929396152496,0.7475062608718872,0.009784447960555553
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,sandlin,0.0005534236552193761,0.23324333131313324,0.7662032842636108
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,snell,0.0004882786306552589,0.0002273383579449728,0.9992844462394714
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,snell,0.773462176322937,0.010793052613735199,0.2157447785139084
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,snell,0.9999947547912598,5.235461230768124e-06,3.045259600042982e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,snell,0.8803197145462036,0.0019475540611892939,0.11773280054330826
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,snell,0.0020410811994224787,0.06852232664823532,0.9294366240501404
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,snell,0.0010386116337031126,0.2704809904098511,0.7284803986549377
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,suarez,0.003992096520960331,0.13521236181259155,0.8607954978942871
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,suarez,0.5416899919509888,0.05763256922364235,0.4006774127483368
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,suarez,0.9999998807907104,6.567987753669513e-08,8.868736856015857e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,suarez,0.9301363825798035,7.88560737419175e-06,0.06985574215650558
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,suarez,0.012899880297482014,0.44285136461257935,0.5442488193511963
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,suarez,0.00973733700811863,0.7498345971107483,0.24042807519435883
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,tong,0.005162098444998264,0.08850011974573135,0.9063377380371094
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,tong,0.09416436403989792,0.005082042887806892,0.9007535576820374
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,tong,0.9993391633033752,0.0006606673123314977,7.420300818239411e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,tong,0.9401191473007202,7.929441198939458e-05,0.05980154871940613
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,tong,0.006824924610555172,0.8920518159866333,0.10112325847148895
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,tong,0.00465095741674304,0.00944413710385561,0.98590487241745
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,topa,0.006923781242221594,0.7311196327209473,0.26195651292800903
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,topa,0.9995385408401489,5.4588817874901e-05,0.00040695228381082416
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,topa,0.9989838004112244,0.0010154356714338064,6.785470532122417e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,topa,0.9972342848777771,1.5214019185805228e-05,0.0027505045291036367
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,topa,0.002680824836716056,0.6946813464164734,0.3026377856731415
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,topa,0.009186743758618832,0.5211484432220459,0.4696647822856903
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,verlander,0.10034093260765076,0.6447722315788269,0.2548868656158447
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,verlander,0.03972980007529259,4.448801337275654e-05,0.9602257609367371
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,verlander,0.9999887943267822,1.1182953130628448e-05,1.4824826921611134e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,verlander,0.9779123067855835,5.346204852685332e-05,0.02203415147960186
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,verlander,0.44476595520973206,0.11684717237949371,0.4383869171142578
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,verlander,0.0011532232165336609,0.9683854579925537,0.030461328104138374
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,1,yesavage,0.009536560624837875,0.0291763786226511,0.9612870216369629
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,1,yesavage,0.9905855059623718,1.7251352346647764e-06,0.009412768296897411
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,1,yesavage,0.9992265701293945,0.0007733793463557959,2.8429768761384366e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,1,yesavage,0.9642788767814636,1.4890306374581996e-05,0.03570621460676193
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,1,yesavage,0.021940352395176888,0.7806409597396851,0.19741858541965485
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,1,yesavage,0.000539013126399368,0.029464460909366608,0.9699965715408325
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,bautista,0.194977268576622,0.11846686899662018,0.686555802822113
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,bautista,0.855587363243103,4.873821808359935e-07,0.1444120705127716
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,bautista,0.99991774559021,6.750058673787862e-06,7.543686660937965e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,bautista,0.9873479604721069,0.0006993857095949352,0.01195261999964714
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,bautista,0.05694169923663139,0.7803915143013,0.16266676783561707
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,bautista,0.00043843002640642226,0.3948473334312439,0.6047142148017883
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,berrios,0.020978279411792755,0.1733459085226059,0.8056758046150208
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,berrios,0.9490136504173279,3.5180441045667976e-05,0.050951141864061356
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,berrios,0.9999990463256836,8.357697822702903e-08,8.313296575579443e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,berrios,0.9483485817909241,0.0007226147572509944,0.05092882737517357
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,berrios,0.030697129666805267,0.7234439253807068,0.24585890769958496
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,berrios,4.938377969665453e-06,0.0038805310614407063,0.9961144924163818
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,brown,0.003991277888417244,0.8603547811508179,0.13565389811992645
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,brown,0.2661910057067871,0.0004389908572193235,0.7333700060844421
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,brown,0.99997878074646,2.083575054712128e-05,4.087385718776204e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,brown,0.3901197016239166,0.027183009311556816,0.5826972723007202
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,brown,0.03413911163806915,0.8928689956665039,0.07299185544252396
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,brown,4.225451448292006e-06,0.9879608750343323,0.0120348846539855
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,bummer,0.06011008843779564,0.4682261049747467,0.47166386246681213
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,bummer,0.9839801788330078,1.311773758061463e-06,0.016018548980355263
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,bummer,0.9999998807907104,1.911385050235026e-09,1.0061837230068704e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,bummer,0.9953096508979797,0.0005304684164002538,0.004159907810389996
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,bummer,0.09774184226989746,0.8777400255203247,0.024518154561519623
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,bummer,1.348136538581457e-05,0.9959843158721924,0.0040022023022174835
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,burnes,0.012840342707931995,0.05399586632847786,0.9331638216972351
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,burnes,0.9901624917984009,2.0650613663519835e-08,0.009837554767727852
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,burnes,0.9999974966049194,5.201890829198419e-08,2.454920377203962e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,burnes,0.6257433891296387,0.00044644225272350013,0.37381014227867126
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,burnes,0.1625797599554062,0.6038346290588379,0.23358561098575592
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,burnes,9.151930134976283e-05,0.20709118247032166,0.7928172945976257
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,cimber,0.03327425941824913,0.4187403917312622,0.5479853749275208
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,cimber,0.976834237575531,1.2325697753112763e-05,0.02315347269177437
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,cimber,1.0,2.102399587755599e-09,4.5394404679655054e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,cimber,0.9948452711105347,3.501425453578122e-05,0.005119791254401207
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,cimber,0.010276068933308125,0.8010135293006897,0.18871042132377625
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,cimber,5.2804560255026445e-05,0.7022513151168823,0.2976958751678467
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,crochet,0.0012399419210851192,0.23052451014518738,0.7682355046272278
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,crochet,0.05985218659043312,0.00013646985462401062,0.9400113821029663
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,crochet,0.9999340772628784,1.3949948879599106e-05,5.1966304454253986e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,crochet,0.9469264149665833,2.463800774421543e-05,0.053049009293317795
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,crochet,0.1934741735458374,0.2804221212863922,0.526103675365448
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,crochet,4.695181360148126e-06,0.9844706058502197,0.015524761751294136
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,doval,0.002128336112946272,0.9504503011703491,0.04742124676704407
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,doval,0.4752689301967621,0.48002588748931885,0.04470517858862877
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,doval,0.9999990463256836,8.539334999113635e-07,1.5272414088940423e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,doval,0.9832221865653992,0.009831883944571018,0.006945953704416752
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,doval,0.031391631811857224,0.8809552192687988,0.08765313774347305
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,doval,0.010524764657020569,0.4428655803203583,0.54660964012146
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,gausman,0.020320536568760872,0.05306125804781914,0.926618218421936
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,gausman,0.9914901852607727,8.445327992490093e-09,0.008509773761034012
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,gausman,1.0,2.2393558361810673e-12,2.851700875439178e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,gausman,0.9969117045402527,3.0515266189468093e-06,0.0030852840282022953
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,gausman,0.23934802412986755,0.5117223262786865,0.2489296942949295
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,gausman,4.324765541241504e-05,0.9307045936584473,0.06925218552350998
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,gilbert,0.06815990060567856,0.001248536049388349,0.9305915236473083
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,gilbert,0.8412050604820251,8.262690585070231e-07,0.1587940901517868
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,gilbert,0.9999737739562988,8.562539619560994e-07,2.5447181542403996e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,gilbert,0.9761900305747986,0.017740007489919662,0.006069897208362818
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,gilbert,0.9152076840400696,0.022959738969802856,0.061832599341869354
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,gilbert,0.0020355924498289824,0.15759491920471191,0.8403694033622742
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,ginkel,0.1647314876317978,0.12435999512672424,0.7109084725379944
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,ginkel,0.9791833758354187,1.1961330983467633e-06,0.02081550471484661
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,ginkel,0.9999978542327881,7.897313025750918e-07,1.3678949244422256e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,ginkel,0.9816595911979675,0.0006109925452619791,0.017729423940181732
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,ginkel,0.03134634345769882,0.8887017965316772,0.07995186001062393
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,ginkel,0.005195009522140026,0.26412180066108704,0.7306831479072571
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,hill,0.08507455885410309,0.10959022492170334,0.8053351640701294
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,hill,0.9247623682022095,1.3911157111579087e-05,0.07522378116846085
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,hill,0.9999995231628418,2.2955650713640807e-09,4.483534610244533e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,hill,0.9337446689605713,0.0030667344108223915,0.06318862736225128
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,hill,0.11573613435029984,0.6800403594970703,0.20422349870204926
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,hill,0.027307502925395966,0.2341332733631134,0.7385591864585876
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,kershaw,0.017962615936994553,0.06251237541437149,0.9195250272750854
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,kershaw,0.038614604622125626,0.0011546403402462602,0.960230827331543
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,kershaw,0.933861494064331,0.06536328047513962,0.0007753213867545128
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,kershaw,0.6997065544128418,0.000531790079548955,0.29976171255111694
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,kershaw,0.011393201537430286,0.878087043762207,0.11051975935697556
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,kershaw,1.0563249816186726e-05,0.01848505064845085,0.9815043807029724
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,lawrence,0.002210088539868593,0.4896700084209442,0.5081199407577515
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,lawrence,0.06772448867559433,4.04975980927702e-06,0.932271420955658
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,lawrence,1.0,2.836732237998518e-10,2.5817980642273142e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,lawrence,0.9487115144729614,1.942896778928116e-05,0.05126902088522911
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,lawrence,0.013781125657260418,0.937218427658081,0.049000512808561325
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,lawrence,0.001945860800333321,0.3004944324493408,0.6975597143173218
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,musgrove,0.003973700571805239,0.5178987383842468,0.47812753915786743
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,musgrove,0.40461328625679016,9.004541061585769e-05,0.5952966809272766
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,musgrove,1.0,3.8220456133331027e-08,5.7377668838398677e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,musgrove,0.9235934615135193,0.0010827066143974662,0.07532373815774918
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,musgrove,0.04182162880897522,0.6258017420768738,0.33237671852111816
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,musgrove,0.004071624483913183,0.5549137592315674,0.4410145878791809
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,peralta,0.011758963577449322,0.7772222757339478,0.21101884543895721
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,peralta,0.8556787371635437,7.687023025937378e-05,0.14424432814121246
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,peralta,1.0,3.337948228931964e-08,4.313854162774078e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,peralta,0.9602803587913513,0.0003543236234690994,0.03936535120010376
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,peralta,0.011834274977445602,0.9626245498657227,0.02554110623896122
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,peralta,0.007740303874015808,0.40547388792037964,0.5867858529090881
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,pivetta,7.446301708569081e-08,0.5611046552658081,0.4388953149318695
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,pivetta,1.4280754356832404e-10,0.00014118297258391976,0.9998588562011719
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,pivetta,0.9999963045120239,3.252029046052485e-08,3.7259071632433916e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,pivetta,0.09199776500463486,0.009841712191700935,0.8981605172157288
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,pivetta,0.0006794243818148971,0.7459338903427124,0.25338661670684814
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,pivetta,1.0673393262550235e-06,0.15147608518600464,0.8485228419303894
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,pressly,0.24331514537334442,0.2160569429397583,0.5406279563903809
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,pressly,0.999392032623291,2.7698379145846275e-09,0.0006079919403418899
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,pressly,1.0,3.076968724258222e-08,1.9873226619893103e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,pressly,0.9439219832420349,0.0001251154171768576,0.05595293268561363
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,pressly,0.17909784615039825,0.6321566700935364,0.1887454092502594
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,pressly,0.00047436443855986,0.16031032800674438,0.8392152786254883
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,rogers,0.02797064185142517,0.3335564136505127,0.6384729743003845
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,rogers,0.5491930246353149,2.1132484107511118e-05,0.4507858455181122
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,rogers,1.0,3.497697687038226e-09,8.590057554158648e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,rogers,0.9710054993629456,9.364348079543561e-05,0.028900790959596634
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,rogers,0.013392731547355652,0.8515853881835938,0.13502196967601776
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,rogers,0.0006704206462018192,0.9792200326919556,0.02010958082973957
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,sale,0.03427276015281677,0.8017830848693848,0.16394414007663727
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,sale,0.8829702138900757,3.2804833608679473e-05,0.11699696630239487
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,sale,0.9999991655349731,1.5974491418546677e-07,7.64504704875435e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,sale,0.9976790547370911,0.00011955740046687424,0.002201434224843979
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,sale,0.17538240551948547,0.6469693183898926,0.17764832079410553
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,sale,8.965277811512351e-05,0.8423385620117188,0.15757179260253906
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,sandlin,0.1264069527387619,0.29533520340919495,0.5782577991485596
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,sandlin,0.9851281046867371,7.2621321578481e-07,0.014871174469590187
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,sandlin,1.0,2.82440654197913e-10,1.6471963348863028e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,sandlin,0.9852610230445862,2.5381148589076474e-05,0.014713604934513569
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,sandlin,0.19143636524677277,0.4462199807167053,0.3623436689376831
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,sandlin,0.0007843990460969508,0.24932414293289185,0.749891459941864
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,snell,0.006830912083387375,0.762954831123352,0.23021429777145386
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,snell,0.9028863906860352,5.475595571624581e-06,0.09710817784070969
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,snell,1.0,7.414222125134984e-09,7.007614488685476e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,snell,0.8494997620582581,0.0025263959541916847,0.14797374606132507
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,snell,0.04433916509151459,0.7809375524520874,0.17472322285175323
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,snell,0.0009196943719871342,0.9636095762252808,0.035470787435770035
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,suarez,0.006170597858726978,0.8116932511329651,0.1821361929178238
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,suarez,0.375832736492157,0.0001735578553052619,0.6239936947822571
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,suarez,0.9999994039535522,1.9700563314017927e-07,3.911659973709902e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,suarez,0.9776041507720947,0.00010781842865981162,0.022288113832473755
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,suarez,0.02371090091764927,0.5874956846237183,0.3887934684753418
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,suarez,0.003270911518484354,0.04878515005111694,0.947943925857544
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,tong,0.0013813150580972433,0.047344598919153214,0.9512740969657898
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,tong,0.8848921060562134,7.300243964891706e-07,0.11510720103979111
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,tong,0.9999997615814209,1.125264548207383e-09,2.2001857757913967e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,tong,0.8600836992263794,0.0001564403501106426,0.13975980877876282
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,tong,0.06354513019323349,0.1632881611585617,0.7731666564941406
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,tong,0.00115491624455899,0.7820411920547485,0.2168038934469223
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,topa,0.0014766835374757648,0.11831251531839371,0.880210816860199
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,topa,0.9191455841064453,1.7973155991057865e-05,0.08083642274141312
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,topa,0.9999784231185913,2.002548353630118e-05,1.5725236153230071e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,topa,0.8634701371192932,0.030605673789978027,0.10592415183782578
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,topa,0.01026366651058197,0.22444859147071838,0.7652876973152161
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,topa,0.002653950359672308,0.701751708984375,0.29559436440467834
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,verlander,0.004683066625148058,0.1796785444021225,0.8156383633613586
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,verlander,0.9550607204437256,0.00011235562851652503,0.04482683166861534
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,verlander,0.999982476234436,9.446604963159189e-06,8.103090294753201e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,verlander,0.20265549421310425,0.06656857579946518,0.7307759523391724
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,verlander,0.003621259704232216,0.8877173662185669,0.10866130888462067
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,verlander,0.005779602099210024,0.9667149186134338,0.027505474165081978
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,2,yesavage,0.001153213088400662,0.7318729758262634,0.2669738531112671
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,2,yesavage,0.9539738893508911,4.098154477105709e-06,0.046022046357393265
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,2,yesavage,0.9999711513519287,2.7293453968013637e-05,1.6033910696933162e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,2,yesavage,0.9966512322425842,5.6239947298308834e-05,0.003292553359642625
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,2,yesavage,0.0016604873817414045,0.8922485113143921,0.10609105229377747
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,2,yesavage,6.272843893384561e-05,0.044760800898075104,0.9551764726638794
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,bautista,0.0009049166110344231,0.008007936179637909,0.9910871386528015
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,bautista,0.7919288873672485,9.707764547783881e-05,0.2079741209745407
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,bautista,0.1736447513103485,0.8263527750968933,2.4510816274414537e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,bautista,0.8953324556350708,0.06527288258075714,0.03939460963010788
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,bautista,0.26674285531044006,0.6639652252197266,0.06929188221693039
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,bautista,0.0002378815261181444,0.5786310434341431,0.42113107442855835
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,berrios,0.0010701491264626384,0.010897730477154255,0.9880321025848389
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,berrios,0.36720722913742065,1.309774597757496e-05,0.6327797770500183
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,berrios,0.9956327080726624,0.0043631489388644695,4.095217718713684e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,berrios,0.8353444337844849,0.0012820217525586486,0.16337357461452484
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,berrios,0.13911126554012299,0.3424171507358551,0.5184715390205383
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,berrios,4.129028820898384e-05,0.004017062019556761,0.9959415793418884
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,brown,0.0026745926588773727,0.04513438418507576,0.9521910548210144
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,brown,0.0008244898053817451,7.33995011614752e-06,0.9991681575775146
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,brown,0.9951974749565125,0.004800638183951378,1.9286112546978984e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,brown,0.5110309720039368,0.007438644301146269,0.48153039813041687
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,brown,0.040860991925001144,0.6325761675834656,0.3265628218650818
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,brown,0.0005665235221385956,0.628364086151123,0.37106937170028687
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,bummer,0.0001525091502116993,0.004562516696751118,0.9952849745750427
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,bummer,0.8392085433006287,3.71811656805221e-05,0.1607542335987091
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,bummer,0.9995437264442444,0.00045588769717141986,3.558653247637267e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,bummer,0.8622904419898987,0.01701025851070881,0.12069930881261826
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,bummer,0.0361081138253212,0.8793715834617615,0.08452028036117554
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,bummer,0.006345577538013458,0.7932294011116028,0.20042499899864197
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,burnes,0.0015769361052662134,0.36065855622291565,0.6377644538879395
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,burnes,0.28297513723373413,0.0002214408596046269,0.7168033719062805
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,burnes,0.8245622515678406,0.17542922496795654,8.535170309187379e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,burnes,0.9768257141113281,0.004466362297534943,0.01870797760784626
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,burnes,0.2715536057949066,0.6610283255577087,0.06741812825202942
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,burnes,0.0001625017321202904,0.7051470875740051,0.29469045996665955
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,cimber,0.05017836391925812,0.009383870288729668,0.9404377937316895
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,cimber,0.953498899936676,0.002096879528835416,0.04440417140722275
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,cimber,0.9959320425987244,0.0040621450170874596,5.851954028912587e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,cimber,0.9481624960899353,0.03222726285457611,0.019610175862908363
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,cimber,0.6223142147064209,0.2154741883277893,0.1622115522623062
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,cimber,0.00011054318747483194,0.03760957717895508,0.9622798562049866
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,crochet,0.1487002670764923,0.11301584541797638,0.7382839322090149
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,crochet,0.9545667171478271,1.0140480299014598e-05,0.045423153787851334
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,crochet,0.9993917942047119,0.000607819005381316,3.019011103333469e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,crochet,0.9805570840835571,0.002477206289768219,0.016965700313448906
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,crochet,0.35847318172454834,0.4271589517593384,0.21436791121959686
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,crochet,7.816679135430604e-05,0.8600538372993469,0.13986803591251373
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,doval,0.6737437844276428,0.17531245946884155,0.15094369649887085
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,doval,0.9999998807907104,1.2811791805233952e-07,4.939173692264376e-08
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,doval,0.9953768253326416,0.004622982814908028,1.4571065776181058e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,doval,0.9977139234542847,0.00046817550901323557,0.0018179391045123339
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,doval,0.5257704854011536,0.4705130457878113,0.0037164567038416862
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,doval,5.032297849538736e-05,0.00614812970161438,0.9938015341758728
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,gausman,0.00017329113325104117,0.007105101831257343,0.9927216172218323
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,gausman,0.1410830169916153,0.00040743546560406685,0.8585094809532166
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,gausman,0.9970184564590454,0.002980913035571575,6.85580516801565e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,gausman,0.7217617630958557,0.05076303333044052,0.2274751514196396
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,gausman,0.005410760175436735,0.9783494472503662,0.016239743679761887
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,gausman,3.374644563791662e-07,0.05460255593061447,0.945397138595581
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,gilbert,6.295649654930457e-05,1.4529687177855521e-06,0.9999356269836426
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,gilbert,0.014367202296853065,1.0625950785936311e-08,0.9856327772140503
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,gilbert,0.6142206192016602,0.38574549555778503,3.390709025552496e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,gilbert,0.7009528279304504,0.25655072927474976,0.04249647259712219
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,gilbert,0.1894429326057434,0.02152079902589321,0.7890363335609436
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,gilbert,0.00462948577478528,0.16718699038028717,0.8281835317611694
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,ginkel,0.007042708341032267,0.018298465758562088,0.9746588468551636
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,ginkel,0.7406154274940491,0.0018316697096452117,0.25755298137664795
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,ginkel,0.9992032647132874,0.0007939856150187552,2.6988905119651463e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,ginkel,0.8242018222808838,0.02519974112510681,0.15059849619865417
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,ginkel,0.043271686881780624,0.5451467037200928,0.4115816056728363
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,ginkel,9.08974907360971e-05,0.2987230718135834,0.7011860013008118
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,hill,0.04536151513457298,0.3712295591831207,0.5834088921546936
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,hill,0.8205010890960693,2.0552881323965266e-05,0.17947834730148315
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,hill,0.5855339765548706,0.41446319222450256,2.7948301521973917e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,hill,0.9083691239356995,0.006642487831413746,0.08498841524124146
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,hill,0.0422142818570137,0.9553803205490112,0.0024053577799350023
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,hill,0.00020694095292128623,0.6850382089614868,0.3147549033164978
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,kershaw,0.0068293483927845955,0.008075417950749397,0.985095202922821
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,kershaw,0.5082820653915405,0.0024400120601058006,0.4892779588699341
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,kershaw,0.9515915513038635,0.04838649183511734,2.190861414419487e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,kershaw,0.2096555233001709,0.105143703520298,0.6852008104324341
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,kershaw,0.01995750702917576,0.3757611811161041,0.6042813062667847
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,kershaw,0.00045708994730375707,0.5735995769500732,0.4259432852268219
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,lawrence,0.041403595358133316,0.05123867467045784,0.9073578119277954
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,lawrence,0.8210341930389404,3.4929773391922936e-05,0.17893090844154358
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,lawrence,0.6799191236495972,0.3200627267360687,1.8138825907954015e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,lawrence,0.9216368794441223,0.0023141184356063604,0.07604893296957016
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,lawrence,0.1212710589170456,0.8371919393539429,0.041537050157785416
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,lawrence,0.00043180366628803313,0.7024320363998413,0.2971360683441162
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,musgrove,0.0031880484893918037,0.18199679255485535,0.8148152232170105
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,musgrove,0.09768550843000412,0.0001669924968155101,0.9021475315093994
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,musgrove,0.9982427358627319,0.001757201156578958,1.2760820311541465e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,musgrove,0.6230594515800476,0.0830131322145462,0.2939273715019226
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,musgrove,0.055101390928030014,0.8776434063911438,0.06725519895553589
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,musgrove,0.0015081156743690372,0.12754687666893005,0.8709450364112854
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,peralta,0.04104005545377731,0.004648604895919561,0.9543113708496094
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,peralta,0.91733717918396,0.0001097752756322734,0.08255310356616974
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,peralta,0.9983124732971191,0.0016842634649947286,3.159335847158218e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,peralta,0.9626485705375671,0.006257374305278063,0.031094135716557503
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,peralta,0.14569728076457977,0.7104988098144531,0.14380396902561188
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,peralta,0.006629505660384893,0.0026042505633085966,0.9907662868499756
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,pivetta,0.004422825761139393,0.011814560741186142,0.9837626218795776
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,pivetta,0.0050659021362662315,0.0032841952051967382,0.991649866104126
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,pivetta,0.9765385985374451,0.023460136726498604,1.295981633120391e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,pivetta,0.7304285764694214,0.11766993254423141,0.1519014835357666
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,pivetta,0.1270918995141983,0.764173686504364,0.10873446613550186
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,pivetta,0.021917372941970825,0.6932380795478821,0.2848444879055023
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,pressly,0.004493043292313814,0.7129371762275696,0.2825697958469391
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,pressly,0.9828320145606995,5.730823613703251e-05,0.017110630869865417
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,pressly,0.9999034404754639,9.655821486376226e-05,7.519186162596725e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,pressly,0.42079800367355347,0.0098380446434021,0.5693638920783997
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,pressly,0.05139610916376114,0.8271974921226501,0.12140639871358871
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,pressly,0.0009488232899457216,0.7067116498947144,0.29233959317207336
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,rogers,0.0004767201899085194,0.01746889390051365,0.9820543527603149
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,rogers,0.1491384506225586,0.0009035282419063151,0.8499580025672913
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,rogers,0.9990633130073547,0.0009259022772312164,1.0805018064274918e-05
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,rogers,0.7274895310401917,0.022819608449935913,0.24969086050987244
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,rogers,0.3123759329319,0.622629702091217,0.06499432027339935
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,rogers,0.0001518849894637242,0.9869621992111206,0.012885923497378826
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,sale,0.021644825115799904,0.04673503339290619,0.931620180606842
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,sale,0.07652793079614639,0.0008596318075433373,0.9226124286651611
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,sale,0.8654869198799133,0.134510800242424,2.304419467691332e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,sale,0.8389171957969666,0.11600453406572342,0.045078352093696594
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,sale,0.3834497928619385,0.5771703124046326,0.039379946887493134
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,sale,0.044357385486364365,0.9032660126686096,0.052376557141542435
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,sandlin,0.045103251934051514,0.4601365029811859,0.49476027488708496
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,sandlin,0.5091014504432678,9.331616297458822e-07,0.49089759588241577
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,sandlin,0.9999980926513672,1.910313130792929e-06,3.32591802987281e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,sandlin,0.4834718704223633,0.010937402956187725,0.5055906772613525
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,sandlin,0.4129433035850525,0.5691092014312744,0.017947416752576828
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,sandlin,0.0014014558400958776,0.6424890160560608,0.3561095595359802
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,snell,0.008471007458865643,0.36581456661224365,0.6257144212722778
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,snell,0.9986090064048767,2.239171180917765e-06,0.0013887555105611682
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,snell,0.9994235038757324,0.0005765309906564653,3.3046500647060384e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,snell,0.8053624033927917,0.019819026812911034,0.17481854557991028
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,snell,0.0701015293598175,0.6717595458030701,0.2581389248371124
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,snell,0.0018022170988842845,0.5770115256309509,0.421186238527298
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,suarez,0.00032123696291819215,0.003562584752216935,0.9961161613464355
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,suarez,0.028438542038202286,4.474432898859959e-06,0.9715570211410522
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,suarez,0.9995161294937134,0.0004828483215533197,1.0641050494086812e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,suarez,0.8792942762374878,0.000995067530311644,0.11971070617437363
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,suarez,0.3803839087486267,0.4251421391963959,0.19447392225265503
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,suarez,0.0001236324169440195,0.05188679322600365,0.9479895830154419
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,tong,0.001010395586490631,0.2747809588909149,0.724208652973175
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,tong,0.5425686836242676,0.00012746843276545405,0.45730388164520264
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,tong,0.9998352527618408,0.00016469361435156316,1.503990709750269e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,tong,0.8058088421821594,0.011228244751691818,0.18296284973621368
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,tong,0.05503205209970474,0.9393919110298157,0.005576035473495722
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,tong,0.00021552131511271,0.8753393292427063,0.12444517761468887
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,topa,0.05719952657818794,0.22882911562919617,0.7139713764190674
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,topa,0.9892877340316772,0.007673964370042086,0.0030382932163774967
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,topa,0.942733108997345,0.0572650283575058,1.962739816008252e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,topa,0.909442663192749,0.05206529051065445,0.03849208727478981
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,topa,0.05813535302877426,0.7821240425109863,0.15974058210849762
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,topa,0.04426496848464012,0.6533052325248718,0.3024297058582306
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,verlander,0.006378539837896824,0.07597541809082031,0.917646050453186
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,verlander,0.5026295781135559,7.774538971716538e-06,0.49736258387565613
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,verlander,0.9937833547592163,0.006207580678164959,8.994730706035625e-06
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,verlander,0.6271217465400696,0.012094846926629543,0.3607834279537201
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,verlander,0.01234341785311699,0.9708063006401062,0.016850266605615616
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,verlander,3.362867209943943e-05,0.7585946321487427,0.24137164652347565
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,3,yesavage,0.012362347915768623,0.1389196813106537,0.848717987537384
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,3,yesavage,0.9879437685012817,7.642835697652117e-08,0.012056123465299606
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,3,yesavage,0.9999456405639648,5.421832247520797e-05,1.5054476421028085e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,3,yesavage,0.9949239492416382,2.6029691071016714e-05,0.005050098989158869
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,3,yesavage,0.14199121296405792,0.7336206436157227,0.12438813596963882
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,3,yesavage,4.457261184143135e-06,0.9778754711151123,0.02212006412446499
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,bautista,0.0067332107573747635,0.1613621711730957,0.8319045901298523
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,bautista,0.06576436012983322,0.02021707408130169,0.9140185117721558
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,bautista,0.9994226694107056,0.0005773745360784233,9.940991141377253e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,bautista,0.9791640639305115,0.017417339608073235,0.003418617183342576
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,bautista,0.6856390237808228,0.25738289952278137,0.0569780208170414
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,bautista,8.467387488053646e-06,0.9853825569152832,0.014609024859964848
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,berrios,0.018051592633128166,0.07043129950761795,0.9115170836448669
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,berrios,0.9676573276519775,0.01557990163564682,0.016762757673859596
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,berrios,1.0,5.494428467756052e-09,2.2073673184436204e-13
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,berrios,0.9853138327598572,0.013102526776492596,0.001583741162903607
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,berrios,0.5150740742683411,0.3631652891635895,0.12176069617271423
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,berrios,0.0005416114581748843,0.9613431096076965,0.0381152480840683
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,brown,0.011290517635643482,0.266169011592865,0.7225404381752014
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,brown,0.46808332204818726,0.008367802947759628,0.5235489010810852
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,brown,0.9999934434890747,6.570433015440358e-06,1.0853995036086417e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,brown,0.9368308186531067,0.04276321455836296,0.020406004041433334
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,brown,0.19416674971580505,0.7962405681610107,0.00959266722202301
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,brown,2.387605945841642e-06,0.9922762513160706,0.00772143853828311
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,bummer,0.0008370331488549709,0.033290963619947433,0.9658719897270203
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,bummer,0.34620049595832825,0.004232065752148628,0.6495674848556519
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,bummer,0.9999995231628418,5.143267003404617e-07,3.6181324603035137e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,bummer,0.998775064945221,0.0006100206519477069,0.0006148566608317196
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,bummer,0.2024022787809372,0.7479265928268433,0.049671072512865067
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,bummer,0.0010181971592828631,0.6625744104385376,0.33640745282173157
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,burnes,0.006683173589408398,0.47669747471809387,0.5166193842887878
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,burnes,0.9433919191360474,9.006888285512105e-05,0.056517962366342545
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,burnes,0.9999998807907104,8.325915246132354e-08,4.4855799630205695e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,burnes,0.9840585589408875,0.0021999578457325697,0.013741492293775082
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,burnes,0.015864243730902672,0.9808674454689026,0.0032682891469448805
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,burnes,0.0004976913915015757,0.9177727103233337,0.08172951638698578
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,cimber,0.044466134160757065,0.4623631238937378,0.49317076802253723
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,cimber,0.990067720413208,0.006822530645877123,0.0031096870079636574
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,cimber,0.9999966621398926,3.16857335747045e-06,1.4182033680754103e-07
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,cimber,0.9855629205703735,0.0027424341533333063,0.011694677174091339
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,cimber,0.02430630475282669,0.8668548464775085,0.10883878171443939
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,cimber,0.00016928224067669362,0.5344063639640808,0.4654243290424347
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,crochet,0.11308684945106506,0.02584819868206978,0.8610649108886719
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,crochet,0.3931191861629486,0.0001191639676108025,0.606761634349823
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,crochet,0.9999788999557495,2.0946106815245003e-05,6.730645907282451e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,crochet,0.9699707627296448,0.000708406267222017,0.029320811852812767
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,crochet,0.4760432839393616,0.24287141859531403,0.281085342168808
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,crochet,3.962657501688227e-05,0.7595170736312866,0.24044327437877655
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,doval,0.5121553540229797,0.28379958868026733,0.20404501259326935
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,doval,0.9917003512382507,0.008030517026782036,0.00026906171115115285
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,doval,0.9999994039535522,6.451352874137228e-07,1.469724678331702e-13
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,doval,0.9776570200920105,0.02200201526284218,0.00034106464590877295
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,doval,0.3129962682723999,0.6832050681114197,0.003798685036599636
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,doval,7.971219133651175e-07,0.711419403553009,0.2885798215866089
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,gausman,0.023297740146517754,0.4231606721878052,0.5535415410995483
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,gausman,0.841625988483429,0.00472683971747756,0.15364724397659302
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,gausman,0.9999991655349731,8.648090101814887e-07,4.50380510663706e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,gausman,0.9887111186981201,0.009061374701559544,0.0022274497896432877
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,gausman,0.020462315529584885,0.9622798562049866,0.01725778728723526
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,gausman,2.3738079107715748e-05,0.15386296808719635,0.8461132645606995
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,gilbert,0.0015148506499826908,0.0003931605606339872,0.998091995716095
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,gilbert,0.8076502084732056,0.00010751238733064383,0.19224223494529724
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,gilbert,1.0,1.1887045792136064e-09,1.4867176933996973e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,gilbert,0.9989951252937317,0.00034490859252400696,0.0006599985645152628
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,gilbert,0.32011860609054565,0.32784828543663025,0.3520331382751465
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,gilbert,6.077427678974345e-05,0.8383836150169373,0.16155560314655304
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,ginkel,0.09237778186798096,0.30739668011665344,0.6002255082130432
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,ginkel,0.9949983358383179,0.0023879455402493477,0.002613803604617715
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,ginkel,0.9999998807907104,8.660951067440692e-08,3.0102070142090653e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,ginkel,0.9983034133911133,0.0014825568068772554,0.00021395155636128038
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,ginkel,0.17235654592514038,0.7702395915985107,0.05740384757518768
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,ginkel,4.2800970732059795e-06,0.5139309763908386,0.4860646724700928
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,hill,0.003963623661547899,0.11581508815288544,0.8802212476730347
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,hill,0.9785000085830688,0.0006121535552665591,0.020887838676571846
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,hill,0.9999998807907104,8.040163379519072e-08,1.063065080408876e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,hill,0.9920616149902344,0.002540434477850795,0.005397974979132414
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,hill,0.019309012219309807,0.41239288449287415,0.5682981014251709
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,hill,0.00021289104188326746,0.713576078414917,0.28621092438697815
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,kershaw,0.007867544889450073,0.02280065231025219,0.9693318009376526
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,kershaw,0.6555716395378113,0.005215315148234367,0.339213103055954
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,kershaw,0.9999971389770508,2.9007487682974897e-06,5.585079509984325e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,kershaw,0.9717516303062439,0.0068863751366734505,0.021362047642469406
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,kershaw,0.1858886033296585,0.6045569181442261,0.20955446362495422
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,kershaw,0.0006382585852406919,0.6137245297431946,0.38563722372055054
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,lawrence,0.0075178914703428745,0.008969209156930447,0.9835129380226135
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,lawrence,0.7186607718467712,0.0014147658366709948,0.2799244821071625
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,lawrence,0.9999969005584717,3.0974363198765786e-06,2.9490143660382273e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,lawrence,0.9991675615310669,0.0003522196493577212,0.00048023107228800654
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,lawrence,0.10994919389486313,0.3618142902851105,0.5282365083694458
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,lawrence,0.00013248564209789038,0.36579036712646484,0.6340771317481995
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,musgrove,0.0015879273414611816,0.01844124123454094,0.9799708127975464
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,musgrove,0.2791079580783844,0.004138607066124678,0.7167534828186035
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,musgrove,0.9999996423721313,3.2395979587818147e-07,2.2306489988466183e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,musgrove,0.9897820949554443,0.0031079419422894716,0.00711008720099926
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,musgrove,0.41105929017066956,0.3289061486721039,0.2600345313549042
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,musgrove,0.0003939014859497547,0.8071846961975098,0.1924213469028473
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,peralta,0.018210336565971375,0.06421235203742981,0.9175772666931152
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,peralta,0.6977377533912659,0.01796724461019039,0.2842949330806732
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,peralta,0.9999980926513672,1.8529556200519437e-06,9.659699706787706e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,peralta,0.9771106243133545,0.017313968390226364,0.005575463641434908
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,peralta,0.020222555845975876,0.9579737186431885,0.021803712472319603
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,peralta,0.0006054395926184952,0.09425736963748932,0.9051371812820435
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,pivetta,0.001979303080588579,0.011730914004147053,0.9862897992134094
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,pivetta,0.001246303436346352,0.851978600025177,0.14677508175373077
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,pivetta,1.0,4.2462189320247035e-09,1.850122138824517e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,pivetta,0.9655249118804932,0.021915480494499207,0.012559523805975914
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,pivetta,0.009517557919025421,0.5268661975860596,0.4636162221431732
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,pivetta,4.594922575051896e-05,0.7184122204780579,0.2815418243408203
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,pressly,0.006574347615242004,0.08741074055433273,0.9060149192810059
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,pressly,0.9785001277923584,0.0023896764032542706,0.01911010965704918
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,pressly,0.9999970197677612,3.038230715901591e-06,5.843003858529983e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,pressly,0.9990957975387573,0.0007054128800518811,0.00019876287842635065
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,pressly,0.1570315808057785,0.6482192873954773,0.1947491317987442
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,pressly,0.000725688470993191,0.7634949088096619,0.23577940464019775
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,rogers,0.03306647762656212,0.3055439591407776,0.6613895297050476
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,rogers,0.9149792790412903,0.003381340065971017,0.08163943141698837
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,rogers,1.0,7.96732724239746e-09,5.969465893818082e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,rogers,0.9934984445571899,0.0036203244235366583,0.002881327411159873
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,rogers,0.19650590419769287,0.7933389544487,0.010155221447348595
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,rogers,9.148131357505918e-05,0.9138845801353455,0.08602384477853775
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,sale,0.0030633609276264906,0.026478217914700508,0.970458447933197
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,sale,0.836082398891449,0.0037011802196502686,0.1602163463830948
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,sale,0.9999969005584717,3.1338431654148735e-06,9.619547380879112e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,sale,0.9977772831916809,0.0018843917641788721,0.000338310026563704
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,sale,0.03207726031541824,0.50520259141922,0.4627200961112976
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,sale,2.364539250265807e-05,0.21692192554473877,0.7830544710159302
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,sandlin,0.01781732589006424,0.023677224293351173,0.9585054516792297
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,sandlin,0.02121450938284397,0.007109451573342085,0.9716759920120239
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,sandlin,0.9999998807907104,1.1490759277421603e-07,2.0420418689326425e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,sandlin,0.9948522448539734,0.0014367717085406184,0.0037109556142240763
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,sandlin,0.11126052588224411,0.8043203949928284,0.0844191387295723
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,sandlin,5.9755904658231884e-05,0.5578209161758423,0.442119300365448
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,snell,0.004574079066514969,0.026455450803041458,0.9689704775810242
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,snell,0.9359697103500366,0.0006122502963989973,0.06341801583766937
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,snell,0.9999998807907104,8.141442009446109e-08,1.113673563091222e-11
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,snell,0.9156911373138428,0.03525453805923462,0.0490543395280838
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,snell,0.17856457829475403,0.5209158658981323,0.30051955580711365
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,snell,2.328187292732764e-05,0.007776987738907337,0.992199718952179
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,suarez,0.005261177662760019,0.041890859603881836,0.9528480172157288
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,suarez,0.9612616300582886,0.0076808203011751175,0.031057585030794144
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,suarez,0.9999995231628418,4.86762473883573e-07,4.3482542566586346e-10
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,suarez,0.9995445609092712,0.00032609497429803014,0.0001293210661970079
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,suarez,0.21026302874088287,0.5533904433250427,0.2363465279340744
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,suarez,0.00017434840265195817,0.29258260130882263,0.707243025302887
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,tong,0.0015199622139334679,0.22938162088394165,0.7690984010696411
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,tong,0.012593977153301239,0.0020262920297682285,0.9853797554969788
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,tong,0.9999998807907104,9.261622579970208e-08,1.2896135714868251e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,tong,0.9975405931472778,0.0015452869702130556,0.0009141126065514982
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,tong,0.011544132605195045,0.9277219176292419,0.06073394790291786
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,tong,0.0016190949827432632,0.5174566507339478,0.48092415928840637
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,topa,0.021904082968831062,0.12261722981929779,0.8554786443710327
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,topa,0.980496346950531,0.0038653251249343157,0.015638310462236404
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,topa,0.9999998807907104,7.198858043011569e-08,4.763155203590941e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,topa,0.9994877576828003,0.0003245079715270549,0.00018765001732390374
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,topa,0.03462248668074608,0.5952246189117432,0.37015292048454285
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,topa,0.00013987926649861038,0.9119027256965637,0.08795731514692307
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,verlander,0.051160670816898346,0.12508438527584076,0.8237549662590027
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,verlander,0.08905962109565735,0.009826328605413437,0.9011141061782837
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,verlander,0.9999896287918091,1.0320893125026487e-05,2.0705612779892135e-09
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,verlander,0.897445023059845,0.07436366379261017,0.028191326186060905
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,verlander,0.02286095917224884,0.7536473274230957,0.22349174320697784
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,verlander,0.0024159085005521774,0.36448806524276733,0.6330960392951965
+scherzer_01,scherzer,three_quarter,1,ambiguous,front-diagonal,R,28.9,True,1,4,yesavage,0.19025541841983795,0.36168503761291504,0.448059618473053
+skenes_01,skenes,three_quarter,1,ambiguous,front-diagonal,R,23.3,True,1,4,yesavage,0.9879671931266785,0.0005022169789299369,0.011530673131346703
+skubal_01,skubal,overhand,0,ambiguous,back-diagonal,L,48.1,True,1,4,yesavage,0.9998376369476318,0.00016228035383392125,3.453746089121523e-08
+valdez_01,valdez,overhand,0,ambiguous,side,L,49.1,False,1,4,yesavage,0.9967833757400513,0.0007005638908594847,0.0025159763172268867
+diaz_01,diaz,low,2,ambiguous,front-diagonal (1B side),R,21.4,True,1,4,yesavage,0.0116428816691041,0.9788864850997925,0.009470688179135323
+ottavino_01,ottavino,low,2,ambiguous,side (3B),R,22.8,False,1,4,yesavage,7.884788828960154e-06,0.9911728501319885,0.008819272741675377

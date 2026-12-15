@@ -1,0 +1,9 @@
+,,shoulder_tilt,shoulder_tilt,shoulder_tilt,upper_arm_elev,upper_arm_elev,upper_arm_elev
+,,mean,std,count,mean,std,count
+split,label,,,,,,
+test,low,9.1,10.6,5,-23.0,26.3,5
+test,overhand,33.2,2.2,4,30.8,8.2,4
+test,three_quarter,27.9,1.3,4,9.6,6.8,4
+train,low,3.0,20.5,9,-24.9,26.3,9
+train,overhand,34.9,18.1,9,-2.5,25.7,9
+train,three_quarter,21.0,12.0,10,-13.1,29.0,10
