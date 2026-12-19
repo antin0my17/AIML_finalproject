@@ -21,3 +21,5 @@ __pycache__/
 # Report drafts (contain test-video frames of the author)
 report/
 results/test/test_release_frames.jpg
+exam_notes.md
+exam_notes.pdf
